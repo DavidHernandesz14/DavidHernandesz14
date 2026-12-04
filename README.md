@@ -1,35 +1,50 @@
 
 # David Hernandez
 
-**Engineering Student | Embedded Systems | FPGA Design | Software Development**
+**Engineering Student | Embedded Systems | FPGA Design | Software & Systems Engineering**
 
 ## About Me
 
-I am an engineering student at California State Polytechnic University, Pomona, with interests in embedded systems, digital hardware design, software engineering, and cybersecurity.
+I am an engineering student at California State Polytechnic University, Pomona, with interests in embedded systems, FPGA development, computer architecture, software engineering, and cybersecurity.
 
-I enjoy developing practical engineering solutions that combine hardware and software, from register-level microcontroller programming to full-stack applications and network security systems.
+I enjoy designing and developing engineering solutions that bridge hardware and software, from register-level microcontroller programming and digital logic design to concurrent software systems and full-stack applications.
 
-My projects reflect my commitment to problem-solving, technical development, and continuous learning.
+My goal is to continue developing practical engineering systems while expanding my experience in hardware-software integration, system architecture, and low-level programming.
 
 ## Technical Skills
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=flat-square)
 ![Verilog](https://img.shields.io/badge/Verilog-543DE0?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-### Embedded Systems & Hardware
+### Embedded Systems & Digital Hardware
 
-- PIC18F microcontrollers
-- Artix-7 FPGA architecture
-- Digital logic design
-- Finite state machines
+- PIC18F microcontroller architecture
+- Artix-7 FPGA development
 - Register-level programming
-- Hardware simulation and debugging
+- RTL and digital logic design
+- Finite state machines
+- ADC, PWM, GPIO, and UART
+- Interrupt-driven programming
+- Memory and register architectures
+- Hardware simulation and verification
+- Peripheral interfacing
+
+### Software & Systems Engineering
+
+- Object-oriented programming
+- Concurrent programming and multithreading
+- Process and job scheduling
+- REST API development
+- Database design and persistence
+- Full-stack application development
+- Network monitoring and anomaly detection
 
 ### Development Tools
 
@@ -41,23 +56,46 @@ My projects reflect my commitment to problem-solving, technical development, and
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-## Featured Projects
+## Featured Engineering Projects
+
+### Embedded Systems & Hardware Engineering
 
 | Project | Description | Technologies |
 |---|---|---|
-| [PrintSync](https://github.com/DavidHernandez14/PrintSync) | Full-stack 3D printer management system featuring concurrent printer simulation, SJF scheduling, and real-time monitoring. | Python, SQLite |
-| [NetPulse-Security](https://github.com/DavidHernandez14/NetPulse-Security) | Network security monitoring system featuring sliding-window anomaly detection and database persistence. | C++, SQLite |
-| [CareerTrack](https://github.com/DavidHernandez14/CareerTrack) | Full-stack internship application tracker for organizing career opportunities. | Python, FastAPI, JavaScript, SQLite |
+| [PIC18F DC Motor Control System](https://github.com/DavidHernandezz14/PIC18F-DC-Motor-Control-System) | Interrupt-driven DC motor controller featuring automatic speed ramping, prioritized interrupts, LCD interfacing, and emergency shutdown. | Embedded C, PIC18F4321, ADC, PWM |
+
+### Software & Systems Engineering
+
+| Project | Description | Technologies |
+|---|---|---|
+| [PrintSync](https://github.com/DavidHernandezz14/PrintSync) | Full-stack 3D printer management system featuring concurrent printer simulation, Shortest Job First scheduling, and real-time monitoring. | Python, SQLite, Concurrency |
+| [CareerTrack](https://github.com/DavidHernandezz14/CareerTrack) | Full-stack internship application tracker designed to organize and manage career opportunities. | Python, FastAPI, JavaScript, SQLite |
+
+### Cybersecurity & Networking
+
+| Project | Description | Technologies |
+|---|---|---|
+| [NetPulse-Security](https://github.com/DavidHernandezz14/NetPulse-Security) | Network security monitoring system featuring sliding-window anomaly detection and database persistence. | C++, SQLite, Networking |
+
+## Academic Engineering Coursework
+
+Collections of laboratory implementations, hardware designs, simulations, and technical exercises completed during my engineering coursework.
+
+| Repository | Technical Focus | Technologies |
+|---|---|---|
+| [PIC18F Embedded Systems](https://github.com/DavidHernandezz14/PIC18F-Embedded-Systems) | Microcontroller programming, register-level development, hardware interrupts, LCD drivers, ADC, PWM, and motor control. | Embedded C, Assembly, MPLAB X |
+| [Artix-7 FPGA Digital Design](https://github.com/DavidHernandezz14/Artix7-FPGA-Digital-Design) | RTL design, finite state machines, arithmetic circuits, memory architectures, seven-segment displays, and Morse-to-ASCII UART communication. | Verilog, Artix-7, Vivado |
 
 ## Areas of Interest
 
-- Embedded systems engineering
+- Embedded systems and firmware engineering
 - FPGA and digital hardware design
 - Hardware-software integration
 - Computer architecture
-- Software engineering
-- Network security
+- Real-time systems
 - Operating systems
+- Software and systems engineering
+- Cybersecurity and networking
 
 ## Education
 
@@ -71,5 +109,4 @@ Engineering Student
 
 ---
 
-Building practical engineering solutions through hardware and software.
-
+*Building practical engineering solutions through hardware and software.*
